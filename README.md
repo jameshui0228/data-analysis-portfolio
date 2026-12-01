@@ -24,7 +24,7 @@ I study Industrial Management Engineering at Korea University and serve as found
 | LLM & AI product engineering | Vertex AI (Gemini), OpenAI API, JSON-schema fact/quote grounding, Korean colloquial NLP | [Daily Friends case study](projects/daily-friends.md), [live web service](https://daily-friends-web.vercel.app) |
 | App, web & operational systems | SwiftUI (iOS · TestFlight · APNs), Next.js, TypeScript, Supabase (PostgreSQL, Auth, Realtime, RLS, Edge Functions), Vercel | [Daily Friends](projects/daily-friends.md), [SDA case study](projects/sda-leadership.md), [ku-sda.com](https://ku-sda.com) |
 | Research & automation tooling | Python, SQLite, CLI, evidence tracking, automated verification (586 plugin tests; 106 Swift + 67 backend/DB + 33 web parity tests) | [AI research tool](projects/startup-intelligence.md), [Daily Friends verification](projects/daily-friends.md) |
-| Data modeling & validation | Python, Pandas, PyTorch, CatBoost, LightGBM, grouped/temporal validation, calibration | [SSG evaluation](projects/kbo-foreign-player-recruitment.md), [MLB scouting repo](https://github.com/jameshui0228/mlb-white-sox-scouting), [prediction operations](projects/statiz-kbo-prediction.md) |
+| Data modeling & validation | Python, Pandas, PyTorch, CatBoost, LightGBM, grouped/temporal validation, calibration | [SSG evaluation](projects/kbo-foreign-player-recruitment.md), [MLB scouting repo](https://github.com/jameshui0228/mlb-white-sox-scouting), [KBO winning formula](https://github.com/jameshui0228/kbo-winning-formula-2023-2026), [prediction operations](projects/statiz-kbo-prediction.md) |
 | Collaboration & documentation | GitHub, reports, session materials, operating guides and handover | [SDA](projects/sda-leadership.md), [SSG handover (Korean)](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 I also use and study Excel and SQL. The table focuses on skills with readily inspectable public evidence.
@@ -33,6 +33,7 @@ I also use and study Excel and SQL. The table focuses on skills with readily ins
 
 | Project | Main Takeaway | Public Scope |
 |---|---|---|
+| [KBO Winning Formula (2023–2026)](https://github.com/jameshui0228/kbo-winning-formula-2023-2026) | 40 team-seasons (882K tracked pitches) decomposing Domestic vs. Foreign/AQ WAR (`R² 81% vs 28%`), 3 myth checks, editorial PNG/SVG charts & KU-SDA magazine feature | Public repo, magazine preview & PDF report |
 | [MLB White Sox Scouting Pipeline](https://github.com/jameshui0228/mlb-white-sox-scouting) | Multi-tier metric normalization across 2.77M pitches (20–80 scale, 10-point role allocation), charts, and front-office briefs | Public repo & PDF reports |
 | [Statiz KBO Win Prediction](projects/statiz-kbo-prediction.md) | Pre-game information constraints, model versions, and prediction logs | Case study |
 | [Warehouse Dispatch Delay Prediction](projects/smart-warehouse-delay.md) | Scenario- and layout-based validation; internal scores versus leaderboard results | Case study |
@@ -59,4 +60,4 @@ I apply these habits across data-informed product building, analytics, and resea
 
 [Evidence and disclosure guide](docs/evidence-and-scope.md)
 
-**Portfolio updated:** 2026-11-26. Each case study states its own data and evaluation context.
+**Portfolio updated:** 2026-12-01. Each case study states its own data and evaluation context.

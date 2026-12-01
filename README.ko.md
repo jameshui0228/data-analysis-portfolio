@@ -25,7 +25,7 @@
 | LLM·AI 서비스 구축 | Vertex AI Gemini, OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석 | [Daily Friends 사례](projects/daily-friends.ko.md), [라이브 서비스](https://daily-friends-web.vercel.app) |
 | 앱·웹·운영 시스템 | SwiftUI iOS(TestFlight·APNs), Next.js, TypeScript, Supabase(PostgreSQL·Auth·Realtime·RLS·Edge Functions), Vercel | [Daily Friends](projects/daily-friends.ko.md), [SDA 운영 사례](projects/sda-leadership.ko.md), [ku-sda.com](https://ku-sda.com) |
 | 리서치·자동화 도구 | Python, SQLite, CLI, 근거·가정 분리, 자동화 검증(플러그인 586개 · Daily Friends Swift 106 / 백엔드 67 / 웹 33개 통과) | [AI 조사 도구](projects/startup-intelligence.ko.md), [Daily Friends 검증](projects/daily-friends.ko.md) |
-| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [MLB 스카우팅](https://github.com/jameshui0228/mlb-white-sox-scouting), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
+| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [MLB 스카우팅](https://github.com/jameshui0228/mlb-white-sox-scouting), [KBO 승리 방정식](https://github.com/jameshui0228/kbo-winning-formula-2023-2026), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
 | 협업·문서화 | GitHub, 분석 보고서, 세션 자료, 운영·인수인계 문서 | [SDA](projects/sda-leadership.ko.md), [SSG 최종 인수인계](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 확인하기 쉬운 역량을 중심으로 구성했습니다.
@@ -34,6 +34,7 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 | 프로젝트 | 읽을 포인트 | 공개 범위 |
 |---|---|---|
+| [KBO 승리 방정식 (2023–2026)](https://github.com/jameshui0228/kbo-winning-formula-2023-2026) | 40개 팀-시즌(88만 구 트래킹) 토종 vs 외국인·AQ WAR 분해(`R² 81% vs 28%`), 3대 통념 검증, 에디토리얼 PNG/SVG 차트 및 KU-SDA 매거진 원고 | 공개 저장소·웹 프리뷰·PDF 보고서 |
 | [MLB 화이트삭스 스카우팅 리포팅 파이프라인](https://github.com/jameshui0228/mlb-white-sox-scouting) | 277만 구 기반 다계층 지표 정규화(20–80·10점 역할 확률 배분), 차트 및 프런트오피스 브리프 자동화 | 공개 저장소·PDF 보고서 |
 | [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 모델 버전·제출 기록 관리 | 사례 요약 |
 | [스마트 창고 출고 지연 예측](projects/smart-warehouse-delay.ko.md) | 시나리오·창고 배치별 검증, 내부 성능과 리더보드 성능의 차이 | 사례 요약 |
@@ -60,4 +61,4 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 세부 기준: [근거와 공개 범위](docs/evidence-and-scope.ko.md)
 
-최근 소개 정리: **2026-11-26**. 각 프로젝트의 데이터·성과 기준일은 개별 문서를 따릅니다.
+최근 소개 정리: **2026-12-01**. 각 프로젝트의 데이터·성과 기준일은 개별 문서를 따릅니다.
