@@ -7,13 +7,15 @@
 
 [GitHub 프로필](https://github.com/jameshui0228) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA 공식 홈페이지](https://ku-sda.com) · [이메일](mailto:jameshui0228@gmail.com)
 
-## 먼저 보실 프로젝트 4개
+## 먼저 보실 대표 프로젝트 6개
 
 | 프로젝트 | 해결한 문제와 결과 | 확인할 수 있는 역량 |
 |---|---|---|
 | **[데일리 프렌즈 — AI 페르소나 iOS·웹 서비스](projects/daily-friends.ko.md)** | 3인 팀 창업 프로젝트 · 승인 사실 기반 LLM 기억 추출과 한국어 화법 엔진을 적용해 SwiftUI iOS 앱(TestFlight 내부 배포)과 웹(Vercel 프로덕션)·Realtime·APNs·Fail-Closed RLS까지 구축 | LLM 근거 검증, SwiftUI, TypeScript, Supabase(PostgreSQL·Realtime·RLS·Edge Functions), Vercel |
 | **[근거를 관리하는 AI 조사 도구](projects/startup-intelligence.ko.md)** | 조사한 정보의 출처·가정·반대 근거와 다음 행동을 연결하는 Codex 플러그인 제작 (586개 테스트 검증) | 업무 구조화, Python·SQLite, AI 에이전트 워크플로, 자동화 도구 검증 |
 | **[SDA 창립·운영 및 웹사이트 구축](projects/sda-leadership.ko.md)** | 데이터 분석 학회를 직접 만들고, 세션·팀 프로젝트·발표 자료를 다음 기수에도 활용할 수 있도록 운영·기록 체계와 공식 홈페이지 구축 | 조직 운영, 협업, 정보 관리, Next.js·Supabase AI 보조 웹 개발 |
+| **[MLB 트렌드 & 시카고 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md)** | MLB 277만 구 트렌드·화이트삭스 360도 진단·MLB+AAA 1,213명 도메인 적응 스크리닝(`→ 최종 1인 Wilber Dotel`), `20–80` 도씨에·15분 발표 PPTX·통합 PDF까지 완결 | LightGBM/SHAP, GMM, TOPSIS/ILP, 도메인 적응, 프런트 스카우팅 리포팅 |
+| **[KBO 승리 방정식 (2023–2026)](projects/kbo-winning-formula-2023-2026.ko.md)** | 40개 팀-시즌(88만 구 트래킹) 토종 vs 외국인·AQ WAR 분해(`R² 81% vs 28%`), 3대 야구 통념 검증, 에디토리얼 PNG/SVG 차트 및 KU-SDA 매거진·PDF 마스터 리포트 제작 | OLS 분해, 자체 ML `Stuff+`/`Location+`, 시그널·노이즈 검증, 에디토리얼 시각화 |
 | **[SSG 영입 의사결정 분석](projects/kbo-foreign-player-recruitment.ko.md)** | 여러 리그의 데이터를 연결해 후보를 비교하고, 모델 평가와 계약·시장 접근성을 함께 반영한 최종 제안서 작성 | 데이터 수집·정리, 비교 분석, 검증, 의사결정 보고서 |
 
 **짧게 보려면:** 각 사례의 `핵심 결과`와 `내 역할`을 먼저 읽고, 증빙 링크에서 코드·보고서·실제 서비스를 확인할 수 있습니다.
@@ -25,7 +27,7 @@
 | LLM·AI 서비스 구축 | Vertex AI Gemini, OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석 | [Daily Friends 사례](projects/daily-friends.ko.md), [라이브 서비스](https://daily-friends-web.vercel.app) |
 | 앱·웹·운영 시스템 | SwiftUI iOS(TestFlight·APNs), Next.js, TypeScript, Supabase(PostgreSQL·Auth·Realtime·RLS·Edge Functions), Vercel | [Daily Friends](projects/daily-friends.ko.md), [SDA 운영 사례](projects/sda-leadership.ko.md), [ku-sda.com](https://ku-sda.com) |
 | 리서치·자동화 도구 | Python, SQLite, CLI, 근거·가정 분리, 자동화 검증(플러그인 586개 · Daily Friends Swift 106 / 백엔드 67 / 웹 33개 통과) | [AI 조사 도구](projects/startup-intelligence.ko.md), [Daily Friends 검증](projects/daily-friends.ko.md) |
-| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [MLB 스카우팅](https://github.com/jameshui0228/mlb-white-sox-scouting), [KBO 승리 방정식](https://github.com/jameshui0228/kbo-winning-formula-2023-2026), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
+| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
 | 협업·문서화 | GitHub, 분석 보고서, 세션 자료, 운영·인수인계 문서 | [SDA](projects/sda-leadership.ko.md), [SSG 최종 인수인계](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 확인하기 쉬운 역량을 중심으로 구성했습니다.
@@ -34,8 +36,6 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 | 프로젝트 | 읽을 포인트 | 공개 범위 |
 |---|---|---|
-| [KBO 승리 방정식 (2023–2026)](https://github.com/jameshui0228/kbo-winning-formula-2023-2026) | 40개 팀-시즌(88만 구 트래킹) 토종 vs 외국인·AQ WAR 분해(`R² 81% vs 28%`), 3대 통념 검증, 에디토리얼 PNG/SVG 차트 및 KU-SDA 매거진 원고 | 공개 저장소·웹 프리뷰·PDF 보고서 |
-| [MLB 화이트삭스 스카우팅 리포팅 파이프라인](https://github.com/jameshui0228/mlb-white-sox-scouting) | 277만 구 기반 다계층 지표 정규화(20–80·10점 역할 확률 배분), 차트 및 프런트오피스 브리프 자동화 | 공개 저장소·PDF 보고서 |
 | [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 모델 버전·제출 기록 관리 | 사례 요약 |
 | [스마트 창고 출고 지연 예측](projects/smart-warehouse-delay.ko.md) | 시나리오·창고 배치별 검증, 내부 성능과 리더보드 성능의 차이 | 사례 요약 |
 | [DACON 모기 궤적 예측](projects/dacon-mosquito-trajectory.ko.md) | 물리 기준 모델에서 잔차 보정·유사 궤적 탐색으로 확장한 과정 | 사례 요약 |
