@@ -35,10 +35,7 @@ I also use and study Excel and SQL. The table focuses on skills with readily ins
 
 | Project | Main Takeaway | Public Scope |
 |---|---|---|
-| [Statiz KBO Win Prediction](projects/statiz-kbo-prediction.md) | Pre-game information constraints, model versions, and prediction logs | Case study |
-| [Warehouse Dispatch Delay Prediction](projects/smart-warehouse-delay.md) | Scenario- and layout-based validation; internal scores versus leaderboard results | Case study |
-| [DACON Mosquito Trajectory Prediction](projects/dacon-mosquito-trajectory.md) | Physics baselines, residual correction, and trajectory retrieval | Case study |
-| [BARAM 2026 Wind Power Forecasting](projects/baram-2026-wind-power-forecast.md) | Temporal validation, information availability, and multiple evaluation objectives | Case study; Korean experiment notes |
+| [Statiz KBO Win Prediction](projects/statiz-kbo-prediction.md) | Pre-game information constraints, live calibration, model versions, and prediction logs | Case study |
 | [MLB Monthly State Clustering](projects/mlb-dec-lineup-strategy.md) | Translating unsupervised clusters into interpretable states and conditional strategy hypotheses | Case study; SDA archive |
 | [K League Match-Record Classification](projects/k-league-prediction.md) | Classifier comparison and the importance of feature timing | Learning record, not verified pre-match forecasting |
 

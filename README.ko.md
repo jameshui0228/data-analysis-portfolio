@@ -36,10 +36,7 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 | 프로젝트 | 읽을 포인트 | 공개 범위 |
 |---|---|---|
-| [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 모델 버전·제출 기록 관리 | 사례 요약 |
-| [스마트 창고 출고 지연 예측](projects/smart-warehouse-delay.ko.md) | 시나리오·창고 배치별 검증, 내부 성능과 리더보드 성능의 차이 | 사례 요약 |
-| [DACON 모기 궤적 예측](projects/dacon-mosquito-trajectory.ko.md) | 물리 기준 모델에서 잔차 보정·유사 궤적 탐색으로 확장한 과정 | 사례 요약 |
-| [BARAM 2026 풍력발전량 예측](projects/baram-2026-wind-power-forecast.ko.md) | 시간 순서 검증, 예측 시점의 정보 제한, 복수 평가 지표 관리 | 사례 요약·실험 기록 |
+| [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 실전 확률 보정·모델 버전·제출 기록 관리 | 사례 요약 |
 | [MLB 월별 상태 군집화](projects/mlb-dec-lineup-strategy.ko.md) | 비지도학습 결과를 해석하고 운용 가설로 연결한 경험 | 사례 요약·공개 아카이브 |
 | [K리그 경기 기록 분류](projects/k-league-prediction.ko.md) | 여러 분류 모델을 비교한 학습 기록과 예측 시점 검증의 중요성 | 학습 기록; 사전 예측 성과로 제시하지 않음 |
 
