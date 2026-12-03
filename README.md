@@ -26,7 +26,7 @@ I study Industrial Management Engineering at Korea University and serve as found
 | LLM & AI product engineering | Vertex AI (Gemini), OpenAI API, JSON-schema fact/quote grounding, Korean colloquial NLP | [Daily Friends case study](projects/daily-friends.md), [live web service](https://daily-friends-web.vercel.app) |
 | App, web & operational systems | SwiftUI (iOS · TestFlight · APNs), Next.js, TypeScript, Supabase (PostgreSQL, Auth, Realtime, RLS, Edge Functions), Vercel | [Daily Friends](projects/daily-friends.md), [SDA case study](projects/sda-leadership.md), [ku-sda.com](https://ku-sda.com) |
 | Research & automation tooling | Python, SQLite, CLI, evidence tracking, automated verification (586 plugin tests; 106 Swift + 67 backend/DB + 33 web parity tests) | [AI research tool](projects/startup-intelligence.md), [Daily Friends verification](projects/daily-friends.md) |
-| Data modeling & validation | Python, Pandas, PyTorch, CatBoost, LightGBM, grouped/temporal validation, calibration | [MLB White Sox scouting](projects/mlb-white-sox-scouting.md), [KBO winning formula](projects/kbo-winning-formula-2023-2026.md), [SSG evaluation](projects/kbo-foreign-player-recruitment.md), [prediction operations](projects/statiz-kbo-prediction.md) |
+| Data modeling & validation | Python, Pandas, PyTorch, CatBoost, LightGBM, grouped/temporal validation, calibration | [MLB White Sox scouting](projects/mlb-white-sox-scouting.md), [KBO winning formula](projects/kbo-winning-formula-2023-2026.md), [KBO summer heat physics](projects/kbo-summer-heat-physics-2023-2026.md), [SSG evaluation](projects/kbo-foreign-player-recruitment.md), [prediction operations](projects/statiz-kbo-prediction.md) |
 | Collaboration & documentation | GitHub, reports, session materials, operating guides and handover | [SDA](projects/sda-leadership.md), [SSG handover (Korean)](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 I also use and study Excel and SQL. The table focuses on skills with readily inspectable public evidence.
@@ -35,6 +35,7 @@ I also use and study Excel and SQL. The table focuses on skills with readily ins
 
 | Project | Main Takeaway | Public Scope |
 |---|---|---|
+| **[KBO Summer Heat Physics (2023–2026)](projects/kbo-summer-heat-physics-2023-2026.md)** | 2,866-game weather + 882K-pitch aerodynamics: why August velocity rises `+0.93 km/h` while HRs jump `+23%`, Gocheok Dome control (`p = 0.87`), humidity myth reversal & Jamsil `+39.4%` surge | [Public repo](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026), magazine, PDF & CSVs |
 | [Statiz KBO Win Prediction](projects/statiz-kbo-prediction.md) | Pre-game information constraints, live calibration, model versions, and prediction logs | Case study |
 | [MLB Monthly State Clustering](projects/mlb-dec-lineup-strategy.md) | Translating unsupervised clusters into interpretable states and conditional strategy hypotheses | Case study; SDA archive |
 | [K League Match-Record Classification](projects/k-league-prediction.md) | Classifier comparison and the importance of feature timing | Learning record, not verified pre-match forecasting |
@@ -57,4 +58,4 @@ I apply these habits across data-informed product building, analytics, and resea
 
 [Evidence and disclosure guide](docs/evidence-and-scope.md)
 
-**Portfolio updated:** 2026-12-01. Each case study states its own data and evaluation context.
+**Portfolio updated:** 2026-12-04. Each case study states its own data and evaluation context.
