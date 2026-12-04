@@ -36,7 +36,7 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 | 프로젝트 | 읽을 포인트 | 공개 범위 |
 |---|---|---|
-| **[삼성 FA 가치평가 & 2027 시뮬레이션](projects/samsung-lions-fa-valuation-2026-2027.ko.md)** | 88만 구 xERA·EB-xwOBA 거울상 오판 해부(원태인 `xERA 3.56` vs 구자욱 `BABIP .415`), 10D/14D PCA 클론, KBO 유일 ABS 엘리베이터(`6.76%`) 및 1만 회 2027 몬테카를로(`72.3 → 78.7승`) | [공개 저장소](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)·매거진·PDF·CSV |
+| **[삼성 FA 가치평가 & 2027 시뮬레이션](projects/samsung-lions-fa-valuation-2026-2027.ko.md)** | 88만 구 xERA·EB-xwOBA 거울상 오판 해부(원태인 `xERA 3.56` vs 구자욱 `BABIP .415`), 8D/10D 스킬 PCA(`72.1%`/`69.9%`), ABS 엘리베이터(`p = 0.00003`, `6.76%`) 및 1만 회 2027 몬테카를로(`72.3 → 78.7승`) | [공개 저장소](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)·매거진·PDF·CSV |
 | **[KBO 여름 폭염 물리학 (2023–2026)](projects/kbo-summer-heat-physics-2023-2026.ko.md)** | 2,866경기 기상·88만 구 3D 트래킹 공기역학 분석: 8월 구속 `+0.93 km/h` 상승 속 홈런 `+23%` 폭증 원인, 고척돔 자연실험(`p = 0.87`), 고습 찜통 반전 및 잠실 `+39.4%` 실증 | [공개 저장소](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026)·매거진·PDF·CSV |
 | [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 실전 확률 보정·모델 버전·제출 기록 관리 | 사례 요약 |
 | [MLB 월별 상태 군집화](projects/mlb-dec-lineup-strategy.ko.md) | 비지도학습 결과를 해석하고 운용 가설로 연결한 경험 | 사례 요약·공개 아카이브 |

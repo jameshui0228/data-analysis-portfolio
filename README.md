@@ -35,7 +35,7 @@ I also use and study Excel and SQL. The table focuses on skills with readily ins
 
 | Project | Main Takeaway | Public Scope |
 |---|---|---|
-| **[Samsung Lions FA Valuation & 2027 Simulation](projects/samsung-lions-fa-valuation-2026-2027.md)** | 882K-pitch xERA/EB-xwOBA mispricing audit (Won Tae-in `3.56 xERA` vs. Gu Ja-wook `.415 BABIP`), 10D/14D PCA clones, KBO-unique ABS Elevator (`6.76%`) & 10,000-run 2027 Monte Carlo (`72.3 → 78.7W`) | [Public repo](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027), magazine, PDF & CSVs |
+| **[Samsung Lions FA Valuation & 2027 Simulation](projects/samsung-lions-fa-valuation-2026-2027.md)** | 882K-pitch xERA/EB-xwOBA mispricing audit (Won Tae-in `3.56 xERA` vs. Gu Ja-wook `.415 BABIP`), 8D/10D skill PCA (`72.1%`/`69.9%`), ABS Elevator (`p = 0.00003`, `6.76%`) & 10,000-run 2027 Monte Carlo (`72.3 → 78.7W`) | [Public repo](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027), magazine, PDF & CSVs |
 | **[KBO Summer Heat Physics (2023–2026)](projects/kbo-summer-heat-physics-2023-2026.md)** | 2,866-game weather + 882K-pitch aerodynamics: why August velocity rises `+0.93 km/h` while HRs jump `+23%`, Gocheok Dome control (`p = 0.87`), humidity myth reversal & Jamsil `+39.4%` surge | [Public repo](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026), magazine, PDF & CSVs |
 | [Statiz KBO Win Prediction](projects/statiz-kbo-prediction.md) | Pre-game information constraints, live calibration, model versions, and prediction logs | Case study |
 | [MLB Monthly State Clustering](projects/mlb-dec-lineup-strategy.md) | Translating unsupervised clusters into interpretable states and conditional strategy hypotheses | Case study; SDA archive |
