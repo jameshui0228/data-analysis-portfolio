@@ -11,12 +11,12 @@
 
 | 프로젝트 | 해결한 문제와 결과 | 확인할 수 있는 역량 |
 |---|---|---|
-| **[데일리 프렌즈 — AI 페르소나 iOS·웹 서비스](projects/daily-friends.ko.md)** | 3인 팀 창업 프로젝트 · 승인 사실 기반 LLM 기억 추출과 한국어 화법 엔진을 적용해 SwiftUI iOS 앱(TestFlight 내부 배포)과 웹(Vercel 프로덕션)·Realtime·APNs·Fail-Closed RLS까지 구축 | LLM 근거 검증, SwiftUI, TypeScript, Supabase(PostgreSQL·Realtime·RLS·Edge Functions), Vercel |
-| **[근거를 관리하는 AI 조사 도구](projects/startup-intelligence.ko.md)** | 조사한 정보의 출처·가정·반대 근거와 다음 행동을 연결하는 Codex 플러그인 제작 (586개 테스트 검증) | 업무 구조화, Python·SQLite, AI 에이전트 워크플로, 자동화 도구 검증 |
-| **[SDA 창립·운영 및 웹사이트 구축](projects/sda-leadership.ko.md)** | 데이터 분석 학회를 직접 만들고, 세션·팀 프로젝트·발표 자료를 다음 기수에도 활용할 수 있도록 운영·기록 체계와 공식 홈페이지 구축 | 조직 운영, 협업, 정보 관리, Next.js·Supabase AI 보조 웹 개발 |
 | **[MLB 트렌드 & 시카고 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md)** | MLB 277만 구 트렌드·화이트삭스 360도 진단·MLB+AAA 1,213명 도메인 적응 스크리닝(`→ 최종 1인 Wilber Dotel`), `20–80` 도씨에·15분 발표 PPTX·통합 PDF까지 완결 | LightGBM/SHAP, GMM, TOPSIS/ILP, 도메인 적응, 프런트 스카우팅 리포팅 |
+| **[삼성 FA 가치평가 & 2027 시뮬레이션](projects/samsung-lions-fa-valuation-2026-2027.ko.md)** | 88만 구 xERA(`5-Fold CV R² 0.582`)·EB-xwOBA 거울상 오판 해부, 8D/10D 스킬 PCA(`72.1%`/`69.9%`), ABS 엘리베이터(`p = 0.00003`) 및 1만 회 2027 몬테카를로(`72.3 → 78.7승`) | xStats 가치평가, PCA/kNN 임베딩, 인과 회귀·DiD, 몬테카를로, Matplotlib |
 | **[KBO 승리 방정식 (2023–2026)](projects/kbo-winning-formula-2023-2026.ko.md)** | 40개 팀-시즌(88만 구 트래킹) 토종 vs 외국인·AQ WAR 분해(`R² 81% vs 28%`), 3대 야구 통념 검증, 에디토리얼 PNG/SVG 차트 및 KU-SDA 매거진·PDF 마스터 리포트 제작 | OLS 분해, 자체 ML `Stuff+`/`Location+`, 시그널·노이즈 검증, 에디토리얼 시각화 |
 | **[SSG 영입 의사결정 분석](projects/kbo-foreign-player-recruitment.ko.md)** | 여러 리그의 데이터를 연결해 후보를 비교하고, 모델 평가와 계약·시장 접근성을 함께 반영한 최종 제안서 작성 | 데이터 수집·정리, 비교 분석, 검증, 의사결정 보고서 |
+| **[SDA 창립·운영 및 웹사이트 구축](projects/sda-leadership.ko.md)** | 데이터 분석 학회를 직접 만들고, 세션·팀 프로젝트·발표 자료를 다음 기수에도 활용할 수 있도록 운영·기록 체계와 공식 홈페이지 구축 | 조직 운영, 협업, 정보 관리, Next.js·Supabase AI 보조 웹 개발 |
+| **[데일리 프렌즈 — AI 페르소나 iOS·웹 서비스](projects/daily-friends.ko.md)** | 3인 팀 창업 프로젝트 · 승인 사실 기반 LLM 기억 추출과 한국어 화법 엔진을 적용해 SwiftUI iOS 앱(TestFlight 내부 배포)과 웹(Vercel 프로덕션)·Realtime·APNs·Fail-Closed RLS까지 구축 | LLM 근거 검증, SwiftUI, TypeScript, Supabase(PostgreSQL·Realtime·RLS·Edge Functions), Vercel |
 
 **짧게 보려면:** 각 사례의 `핵심 결과`와 `내 역할`을 먼저 읽고, 증빙 링크에서 코드·보고서·실제 서비스를 확인할 수 있습니다.
 
@@ -36,8 +36,8 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 | 프로젝트 | 읽을 포인트 | 공개 범위 |
 |---|---|---|
-| **[삼성 FA 가치평가 & 2027 시뮬레이션](projects/samsung-lions-fa-valuation-2026-2027.ko.md)** | 88만 구 xERA·EB-xwOBA 거울상 오판 해부(원태인 `xERA 3.56` vs 구자욱 `BABIP .415`), 8D/10D 스킬 PCA(`72.1%`/`69.9%`), ABS 엘리베이터(`p = 0.00003`, `6.76%`) 및 1만 회 2027 몬테카를로(`72.3 → 78.7승`) | [공개 저장소](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027)·매거진·PDF·CSV |
 | **[KBO 여름 폭염 물리학 (2023–2026)](projects/kbo-summer-heat-physics-2023-2026.ko.md)** | 2,866경기 기상·88만 구 3D 트래킹 공기역학 분석: 8월 구속 `+0.93 km/h` 상승 속 홈런 `+23%` 폭증 원인, 고척돔 자연실험(`p = 0.87`), 고습 찜통 반전 및 잠실 `+39.4%` 실증 | [공개 저장소](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026)·매거진·PDF·CSV |
+| [근거를 관리하는 AI 조사 도구](projects/startup-intelligence.ko.md) | 정보의 출처·가정·반대 근거와 다음 행동을 연결하는 Codex 플러그인 제작 (586개 테스트 검증) | [공개 저장소](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)·사례 요약 |
 | [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 실전 확률 보정·모델 버전·제출 기록 관리 | 사례 요약 |
 | [MLB 월별 상태 군집화](projects/mlb-dec-lineup-strategy.ko.md) | 비지도학습 결과를 해석하고 운용 가설로 연결한 경험 | 사례 요약·공개 아카이브 |
 | [K리그 경기 기록 분류](projects/k-league-prediction.ko.md) | 여러 분류 모델을 비교한 학습 기록과 예측 시점 검증의 중요성 | 학습 기록; 사전 예측 성과로 제시하지 않음 |

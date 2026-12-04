@@ -10,12 +10,12 @@ I study Industrial Management Engineering at Korea University and serve as found
 
 | Project | What I Worked On | Skills Demonstrated |
 |---|---|---|
-| **[Daily Friends (AI Persona iOS & Web App)](projects/daily-friends.md)** | 3-person startup project: SwiftUI iOS (TestFlight internal beta) & Web PWA (Vercel) with Vertex AI Gemini grounding, Korean colloquial NLP, Supabase Realtime, APNs push & Fail-Closed RLS | LLM grounding, SwiftUI, TypeScript, Supabase (PostgreSQL/Realtime/RLS/Edge Functions), Vercel |
-| **[Evidence-Tracked AI Research Tool](projects/startup-intelligence.md)** | A Codex plugin linking sources, assumptions, counterevidence, decisions, and next steps (586 tests verified) | Workflow design, Python, SQLite, AI agents, software testing |
-| **[SDA: Leadership & Platform Development](projects/sda-leadership.md)** | A data analytics society with recurring sessions, team projects, and an archive designed for future cohorts | Leadership, coordination, knowledge management, Next.js & Supabase web development |
 | **[MLB Macro Trends & White Sox Scouting](projects/mlb-white-sox-scouting.md)** | 2.77M-pitch Statcast trend study, domain-adapted MLB+AAA screening (`1,213 → 1`), `20–80` dossier, 15-min deck & integrated strategy PDF | LightGBM/SHAP, GMM, TOPSIS/ILP, domain adaptation, scouting reporting |
+| **[Samsung Lions FA Valuation & 2027 Simulation](projects/samsung-lions-fa-valuation-2026-2027.md)** | 882K-pitch xERA (`5-Fold CV R² 0.582`) / EB-xwOBA mispricing audit, 8D/10D skill PCA (`72.1%`/`69.9%`), ABS Elevator (`p = 0.00003`) & 10,000-run 2027 Monte Carlo | xStats valuation, PCA/kNN embeddings, causal OLS/DiD, Monte Carlo, Matplotlib |
 | **[KBO Winning Formula (2023–2026)](projects/kbo-winning-formula-2023-2026.md)** | 40 team-seasons (882K tracked pitches) decomposing Domestic vs. Foreign/AQ WAR (`R² 81% vs 28%`), 3 myth checks, editorial PNG/SVG charts & KU-SDA magazine feature | OLS decomposition, ML `Stuff+`/`Location+`, signal-vs-noise audit, editorial data viz |
 | **[SSG Recruitment Decision Support](projects/kbo-foreign-player-recruitment.md)** | Multi-league candidate assessment combining model evidence, team fit, and contract and market constraints | Data integration, validation, comparative analysis, decision reporting |
+| **[SDA: Leadership & Platform Development](projects/sda-leadership.md)** | A data analytics society with recurring sessions, team projects, and an archive designed for future cohorts | Leadership, coordination, knowledge management, Next.js & Supabase web development |
+| **[Daily Friends (AI Persona iOS & Web App)](projects/daily-friends.md)** | 3-person startup project: SwiftUI iOS (TestFlight internal beta) & Web PWA (Vercel) with Vertex AI Gemini grounding, Korean colloquial NLP, Supabase Realtime, APNs push & Fail-Closed RLS | LLM grounding, SwiftUI, TypeScript, Supabase (PostgreSQL/Realtime/RLS/Edge Functions), Vercel |
 
 **A quick tour:** Start with the outcomes and my role in each case study, then follow the evidence links to code, reports, or the live service. Case studies are in English; original reports, session materials, and historical experiment logs are primarily in Korean.
 
@@ -35,8 +35,8 @@ I also use and study Excel and SQL. The table focuses on skills with readily ins
 
 | Project | Main Takeaway | Public Scope |
 |---|---|---|
-| **[Samsung Lions FA Valuation & 2027 Simulation](projects/samsung-lions-fa-valuation-2026-2027.md)** | 882K-pitch xERA/EB-xwOBA mispricing audit (Won Tae-in `3.56 xERA` vs. Gu Ja-wook `.415 BABIP`), 8D/10D skill PCA (`72.1%`/`69.9%`), ABS Elevator (`p = 0.00003`, `6.76%`) & 10,000-run 2027 Monte Carlo (`72.3 → 78.7W`) | [Public repo](https://github.com/jameshui0228/samsung-lions-fa-valuation-2026-2027), magazine, PDF & CSVs |
 | **[KBO Summer Heat Physics (2023–2026)](projects/kbo-summer-heat-physics-2023-2026.md)** | 2,866-game weather + 882K-pitch aerodynamics: why August velocity rises `+0.93 km/h` while HRs jump `+23%`, Gocheok Dome control (`p = 0.87`), humidity myth reversal & Jamsil `+39.4%` surge | [Public repo](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026), magazine, PDF & CSVs |
+| [Evidence-Tracked AI Research Tool](projects/startup-intelligence.md) | Codex plugin linking sources, assumptions, counterevidence, decisions, and next steps (586 automated tests) | [Public repo](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace), case study |
 | [Statiz KBO Win Prediction](projects/statiz-kbo-prediction.md) | Pre-game information constraints, live calibration, model versions, and prediction logs | Case study |
 | [MLB Monthly State Clustering](projects/mlb-dec-lineup-strategy.md) | Translating unsupervised clusters into interpretable states and conditional strategy hypotheses | Case study; SDA archive |
 | [K League Match-Record Classification](projects/k-league-prediction.md) | Classifier comparison and the importance of feature timing | Learning record, not verified pre-match forecasting |
