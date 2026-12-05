@@ -27,7 +27,7 @@
 | LLM·AI 서비스 구축 | Vertex AI Gemini, OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석 | [Daily Friends 사례](projects/daily-friends.ko.md), [라이브 서비스](https://daily-friends-web.vercel.app) |
 | 앱·웹·운영 시스템 | SwiftUI iOS(TestFlight·APNs), Next.js, TypeScript, Supabase(PostgreSQL·Auth·Realtime·RLS·Edge Functions), Vercel | [Daily Friends](projects/daily-friends.ko.md), [SDA 운영 사례](projects/sda-leadership.ko.md), [ku-sda.com](https://ku-sda.com) |
 | 리서치·자동화 도구 | Python, SQLite, CLI, 근거·가정 분리, 자동화 검증(플러그인 586개 · Daily Friends Swift 106 / 백엔드 67 / 웹 33개 통과) | [AI 조사 도구](projects/startup-intelligence.ko.md), [Daily Friends 검증](projects/daily-friends.ko.md) |
-| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [삼성 FA 가치평가](projects/samsung-lions-fa-valuation-2026-2027.ko.md), [KBO 여름 폭염 물리학](projects/kbo-summer-heat-physics-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
+| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [KBO 카운트 게임이론](projects/kbo-count-game-theory-2023-2026.ko.md), [삼성 FA 가치평가](projects/samsung-lions-fa-valuation-2026-2027.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [KBO 여름 폭염 물리학](projects/kbo-summer-heat-physics-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
 | 협업·문서화 | GitHub, 분석 보고서, 세션 자료, 운영·인수인계 문서 | [SDA](projects/sda-leadership.ko.md), [SSG 최종 인수인계](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 확인하기 쉬운 역량을 중심으로 구성했습니다.
@@ -36,6 +36,7 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 | 프로젝트 | 읽을 포인트 | 공개 범위 |
 |---|---|---|
+| **[KBO 카운트 게임이론·마르코프 체인 (2023–2026)](projects/kbo-count-game-theory-2023-2026.ko.md)** | 88만 구 12상태 흡수 마르코프 체인(`(I-Q)⁻¹R`), 2D 커널 기대wOBA 곡면, 투수 고정효과 0-2 0–5cm 섀도우 우위(`-35.6p, p=0.000001`), 0-0·3-0 타자 게임이론 및 시즌 9.8실점 절감 | [공개 저장소](https://github.com/jameshui0228/kbo-count-game-theory-2023-2026)·매거진·PDF·CSV |
 | **[KBO 여름 폭염 물리학 (2023–2026)](projects/kbo-summer-heat-physics-2023-2026.ko.md)** | 2,866경기 기상·88만 구 3D 트래킹 공기역학 분석: 8월 구속 `+0.93 km/h` 상승 속 홈런 `+23%` 폭증 원인, 고척돔 자연실험(`p = 0.87`), 고습 찜통 반전 및 잠실 `+39.4%` 실증 | [공개 저장소](https://github.com/jameshui0228/kbo-summer-heat-physics-2023-2026)·매거진·PDF·CSV |
 | [근거를 관리하는 AI 조사 도구](projects/startup-intelligence.ko.md) | 정보의 출처·가정·반대 근거와 다음 행동을 연결하는 Codex 플러그인 제작 (586개 테스트 검증) | [공개 저장소](https://github.com/jameshui0228/korea-startup-intelligence-team-marketplace)·사례 요약 |
 | [Statiz KBO 승부예측](projects/statiz-kbo-prediction.ko.md) | 경기 전 정보만 사용하는 예측 파이프라인, 실전 확률 보정·모델 버전·제출 기록 관리 | 사례 요약 |
