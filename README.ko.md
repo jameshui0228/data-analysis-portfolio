@@ -7,11 +7,12 @@
 
 [GitHub 프로필](https://github.com/jameshui0228) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA 공식 홈페이지](https://ku-sda.com) · [이메일](mailto:jameshui0228@gmail.com)
 
-## 먼저 보실 대표 프로젝트 6개
+## 먼저 보실 대표 프로젝트 7개
 
 | 프로젝트 | 해결한 문제와 결과 | 확인할 수 있는 역량 |
 |---|---|---|
 | **[MLB 트렌드 & 시카고 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md)** | MLB 277만 구 트렌드·화이트삭스 360도 진단·MLB+AAA 1,213명 도메인 적응 스크리닝(`→ 최종 1인 Wilber Dotel`), `20–80` 도씨에·15분 발표 PPTX·통합 PDF까지 완결 | LightGBM/SHAP, GMM, TOPSIS/ILP, 도메인 적응, 프런트 스카우팅 리포팅 |
+| **[KBO 2군 재정비 말소 인과 검증 (2023–2026)](projects/kbo-demotion-causal-inference-2023-2026.ko.md)** | 일별 엔트리 72만 행·3D 트래킹 88만 구 결합, Leave-Out 1:3 매칭(`|SMD| <= 0.054`)·Event-Study·DiD로 타자·투수 반등의 98–100%가 평균 회귀(`p = 0.83/0.86`)임을 입증하고 대체 콜업 기회비용(`-11.6p wOBA`) 산출 | 인과추론, 1:3 매칭·DiD, 플라시보 검증, 3D 트래킹, Matplotlib |
 | **[삼성 FA 가치평가 & 2027 시뮬레이션](projects/samsung-lions-fa-valuation-2026-2027.ko.md)** | 88만 구 xERA(`5-Fold CV R² 0.582`)·EB-xwOBA 거울상 오판 해부, 8D/10D 스킬 PCA(`72.1%`/`69.9%`), ABS 엘리베이터(`p = 0.00003`) 및 1만 회 2027 몬테카를로(`72.3 → 78.7승`) | xStats 가치평가, PCA/kNN 임베딩, 인과 회귀·DiD, 몬테카를로, Matplotlib |
 | **[KBO 승리 방정식 (2023–2026)](projects/kbo-winning-formula-2023-2026.ko.md)** | 40개 팀-시즌(88만 구 트래킹) 토종 vs 외국인·AQ WAR 분해(`R² 81% vs 28%`), 3대 야구 통념 검증, 에디토리얼 PNG/SVG 차트 및 KU-SDA 매거진·PDF 마스터 리포트 제작 | OLS 분해, 자체 ML `Stuff+`/`Location+`, 시그널·노이즈 검증, 에디토리얼 시각화 |
 | **[SSG 영입 의사결정 분석](projects/kbo-foreign-player-recruitment.ko.md)** | 여러 리그의 데이터를 연결해 후보를 비교하고, 모델 평가와 계약·시장 접근성을 함께 반영한 최종 제안서 작성 | 데이터 수집·정리, 비교 분석, 검증, 의사결정 보고서 |
@@ -27,7 +28,7 @@
 | LLM·AI 서비스 구축 | Vertex AI Gemini, OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석 | [Daily Friends 사례](projects/daily-friends.ko.md), [라이브 서비스](https://daily-friends-web.vercel.app) |
 | 앱·웹·운영 시스템 | SwiftUI iOS(TestFlight·APNs), Next.js, TypeScript, Supabase(PostgreSQL·Auth·Realtime·RLS·Edge Functions), Vercel | [Daily Friends](projects/daily-friends.ko.md), [SDA 운영 사례](projects/sda-leadership.ko.md), [ku-sda.com](https://ku-sda.com) |
 | 리서치·자동화 도구 | Python, SQLite, CLI, 근거·가정 분리, 자동화 검증(플러그인 586개 · Daily Friends Swift 106 / 백엔드 67 / 웹 33개 통과) | [AI 조사 도구](projects/startup-intelligence.ko.md), [Daily Friends 검증](projects/daily-friends.ko.md) |
-| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 그룹·시계열 검증, 확률 보정 | [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [KBO 카운트 게임이론](projects/kbo-count-game-theory-2023-2026.ko.md), [삼성 FA 가치평가](projects/samsung-lions-fa-valuation-2026-2027.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [KBO 여름 폭염 물리학](projects/kbo-summer-heat-physics-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
+| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 인과 매칭·DiD, 그룹·시계열 검증, 확률 보정 | [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [KBO 2군 재정비 인과검증](projects/kbo-demotion-causal-inference-2023-2026.ko.md), [KBO 카운트 게임이론](projects/kbo-count-game-theory-2023-2026.ko.md), [삼성 FA 가치평가](projects/samsung-lions-fa-valuation-2026-2027.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [KBO 여름 폭염 물리학](projects/kbo-summer-heat-physics-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
 | 협업·문서화 | GitHub, 분석 보고서, 세션 자료, 운영·인수인계 문서 | [SDA](projects/sda-leadership.ko.md), [SSG 최종 인수인계](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 확인하기 쉬운 역량을 중심으로 구성했습니다.
@@ -61,4 +62,4 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 세부 기준: [근거와 공개 범위](docs/evidence-and-scope.ko.md)
 
-최근 소개 정리: **2026-12-04**. 각 프로젝트의 데이터·성과 기준일은 개별 문서를 따릅니다.
+최근 소개 정리: **2026-12-06**. 각 프로젝트의 데이터·성과 기준일은 개별 문서를 따릅니다.
