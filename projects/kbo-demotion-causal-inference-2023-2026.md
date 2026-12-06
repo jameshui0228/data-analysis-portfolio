@@ -25,4 +25,4 @@
 ## Public Deliverables
 
 - [Public Repository](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026) (code, 7 verified CSV tables, JSON summary, 4 PNG+SVG R&D charts, Markdown, HTML, 5-page print PDF)
-- [Korean Magazine Feature](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026/blob/main/KU_SDA_%EB%A7%A4%EA%B1%B0%EC%A7%84_2%EA%B5%B0%EC%9E%AC%EC%A0%95%EB%B9%84%EC%9D%B8%EA%B3%BC%EA%B2%80%EC%A6%95.md)
+- [Korean Magazine Feature](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026/blob/main/ku_sda_kbo_demotion_causal_magazine.md)

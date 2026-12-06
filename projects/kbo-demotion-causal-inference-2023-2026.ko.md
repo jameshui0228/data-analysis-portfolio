@@ -25,4 +25,4 @@
 ## 공개 산출물
 
 - [공개 GitHub 저장소](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026) (파이프라인 코드, 검증 CSV 7종, JSON, PNG·SVG 차트 4종, 매거진 MD·HTML·5p PDF)
-- [매거진 전문 (Markdown)](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026/blob/main/KU_SDA_%EB%A7%A4%EA%B1%B0%EC%A7%84_2%EA%B5%B0%EC%9E%AC%EC%A0%95%EB%B9%84%EC%9D%B8%EA%B3%BC%EA%B2%80%EC%A6%95.md)
+- [매거진 전문 (Markdown)](https://github.com/jameshui0228/kbo-demotion-causal-inference-2023-2026/blob/main/ku_sda_kbo_demotion_causal_magazine.md)
