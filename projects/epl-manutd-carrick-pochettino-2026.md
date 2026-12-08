@@ -1,4 +1,4 @@
-# From 3rd to 19th: Manchester United 2025/26–2026/27 Regime & Collapse Study
+# 33.7% Relegation Risk (61.4% With Injuries): How Manchester United Became Real Relegation Candidates
 
 [한국어 사례](epl-manutd-carrick-pochettino-2026.ko.md) · [Back to Portfolio](../README.md) · [Public Repository](https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026)
 

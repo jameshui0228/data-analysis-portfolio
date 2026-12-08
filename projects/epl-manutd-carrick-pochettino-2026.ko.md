@@ -1,4 +1,4 @@
-# 지난 시즌 3위에서 19위 강등권으로: 맨유 25/26–26/27 체제 변화 및 부진 원인 분석
+# 강등 확률 33.7%, 부상 겹치면 61.4% — 맨유는 어쩌다 진짜 강등 후보가 됐나
 
 [English Case Study](epl-manutd-carrick-pochettino-2026.md) · [포트폴리오로 돌아가기](../README.ko.md) · [공개 저장소](https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026)
 
