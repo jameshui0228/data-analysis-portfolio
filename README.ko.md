@@ -7,13 +7,14 @@
 
 [GitHub 프로필](https://github.com/jameshui0228) · [Daily Friends (Live)](https://daily-friends-web.vercel.app) · [SDA 공식 홈페이지](https://ku-sda.com) · [이메일](mailto:jameshui0228@gmail.com)
 
-## 먼저 보실 대표 프로젝트 11개
+## 먼저 보실 대표 프로젝트 12개
 
 | 프로젝트 | 해결한 문제와 결과 | 확인할 수 있는 역량 |
 |---|---|---|
 | **[토트넘 데 제르비 2.0 철학 & 초반 vs 최근 실무 해부](projects/epl-tottenham-de-zerbi-2026.ko.md)** | 브라이튼·마르세유 115G + 토트넘 67G 원문·370개 2D 슈팅·150개 키패스·공식 Opta 565행: `xGA 1.37–1.49 → 0.79`·롱볼 반토막(`Opp xG/Sh -41%`), 교란 제거 순수 11v11 검증(`p=0.109`, `4-2-3-1 +1.06` vs `4-3-3 -0.70`), 스루패스 사막(`3/150`)·공중볼 경고(`24.6%`), 연말 5연전 대응표·1만 회 챔스(`14.0% → 73.6%`) 및 13p PDF 제작 | 2D 공간 슈팅, 순수 11v11·SOS 교란 통제, 키패스·역할 지도, 포아송 몬테카를로, 실무 대응 스카우팅 |
 | **[맨유 25/26–26/27 체제 변화 & 추락 원인 분석](projects/epl-manutd-carrick-pochettino-2026.ko.md)** | 57경기 90분 기록·공식 Opta 476행·구·신 코치진 12명 훈련 철학 비교: 캐릭 25/26 3위가 상위 `0.52%` 초과 성과였음을 1만 회 시뮬레이션으로 입증, 루크 쇼 유무(`xGA 1.50 vs 3.39`)·수비 원칙 충돌(`뒷공간 0% → 36.4%`)·교체 부트스트랩(`p = 0.013`)·잔여 240경기 강등 확률(`33.7% → 3.0%`) 분석 및 13p 인쇄용 PDF 제작 | 포아송 몬테카를로, On/Off 수비 지표, 부트스트랩 검증, 정성·정량 결합, Matplotlib |
 | **[MLB 트렌드 & 시카고 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md)** | MLB 277만 구 트렌드·화이트삭스 360도 진단·MLB+AAA 1,213명 도메인 적응 스크리닝(`→ 최종 1인 Wilber Dotel`), `20–80` 도씨에·15분 발표 PPTX·통합 PDF까지 완결 | LightGBM/SHAP, GMM, TOPSIS/ILP, 도메인 적응, 프런트 스카우팅 리포팅 |
+| **[두산 곽빈 154km/h 포심·3D 터널링 & 포수 교란 해부 (2026)](projects/doosan-kwak-bin-pitch-sequencing-2026.ko.md)** | 2026 KBO 221,606구 실측 RV + 곽빈 2,664구 3D 해부: '신예 윤준호 효과'의 시기 교란 통제(`p = 0.956/0.758`), 1위 `커터 → 체인지업` 터널(`23.1 cm → 49.3 cm, 2.13배, RV -4.98`) vs 19위 `커터 → 포심` 함정(`RV +2.82, p = 0.0057`, KBO 56,661구 교차검증) 및 2027 경험적 베이즈 처방전(`-2.94 / -6.05실점`) | 3D 터널링 물리, 마르코프 전이 RV/100, 교란 통제 OLS, 순열검정, 경험적 베이즈 시뮬레이션 |
 | **[고우석 MLB 실패 & 5일 뒤 KBO 복귀 3D 해부 (2023–2026)](projects/kbo-mlb-go-woosuk-forensics-2023-2026.ko.md)** | KBO 1,114구·AAA 1,456구·MLB 호크아이 86구 A–B–A 자연실험: 같은 152km/h가 KBO 상위 1.7%에서 MLB 하위 0.7% 구위(`Stuff+ 82.0`)로 추락한 물리학, 2.5cm 미만 커터(`102.2 mph` 피타구)·좌타 OPS `1.616`·이물질 징계 후 회전수 불변 검증 및 5일 만의 KBO `ERA 1.57` 업그레이드 | 한·미 3D 좌표 정렬, 호크아이 해부, FanGraphs `Stuff+`, 자연실험, Matplotlib |
 | **[2027 KBO 미계약 FA 적정 몸값 & 최적 매칭](projects/kbo-2027-fa-optimal-fit-matching.ko.md)** | 구자욱 308억·원태인 195억 직후(2026.12) 미계약 FA 14인 88만 구 3D·`Pitching+` 정밀 진단, A·B·C 등급 보상 부담·헝가리안 최적 배정·1만 회 2027 시뮬레이션(LG·롯데 5강 +31%p, 삼성 우승 21.7%) | 3D 가치평가, NPV·FA 보상 모델링, 헝가리안 배정, 몬테카를로, Matplotlib |
 | **[KBO 2군 재정비 말소 인과 검증 (2023–2026)](projects/kbo-demotion-causal-inference-2023-2026.ko.md)** | 일별 엔트리 72만 행·3D 트래킹 88만 구 결합, Leave-Out 1:3 매칭(`|SMD| <= 0.054`)·Event-Study·DiD로 타자·투수 반등의 98–100%가 평균 회귀(`p = 0.83/0.86`)임을 입증하고 대체 콜업 기회비용(`-11.6p wOBA`) 산출 | 인과추론, 1:3 매칭·DiD, 플라시보 검증, 3D 트래킹, Matplotlib |
@@ -32,7 +33,7 @@
 | LLM·AI 서비스 구축 | Vertex AI Gemini, OpenAI API, JSON Schema 근거 검증, 한국어 구어체 화법 분석 | [Daily Friends 사례](projects/daily-friends.ko.md), [라이브 서비스](https://daily-friends-web.vercel.app) |
 | 앱·웹·운영 시스템 | SwiftUI iOS(TestFlight·APNs), Next.js, TypeScript, Supabase(PostgreSQL·Auth·Realtime·RLS·Edge Functions), Vercel | [Daily Friends](projects/daily-friends.ko.md), [SDA 운영 사례](projects/sda-leadership.ko.md), [ku-sda.com](https://ku-sda.com) |
 | 리서치·자동화 도구 | Python, SQLite, CLI, 근거·가정 분리, 자동화 검증(플러그인 586개 · Daily Friends Swift 106 / 백엔드 67 / 웹 33개 통과) | [AI 조사 도구](projects/startup-intelligence.ko.md), [Daily Friends 검증](projects/daily-friends.ko.md) |
-| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 인과 매칭·DiD, 헝가리안 최적 배정, 포아송 몬테카를로·부트스트랩, 2D 공간 슈팅·SOS 검증, 확률 보정 | [토트넘 데 제르비 2.0 분석](projects/epl-tottenham-de-zerbi-2026.ko.md), [맨유 25/26–26/27 체제 변화 분석](projects/epl-manutd-carrick-pochettino-2026.ko.md), [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [고우석 MLB 3D 해부](projects/kbo-mlb-go-woosuk-forensics-2023-2026.ko.md), [2027 KBO 미계약 FA 최적 매칭](projects/kbo-2027-fa-optimal-fit-matching.ko.md), [KBO 2군 재정비 인과검증](projects/kbo-demotion-causal-inference-2023-2026.ko.md), [KBO 카운트 게임이론](projects/kbo-count-game-theory-2023-2026.ko.md), [삼성 FA 가치평가](projects/samsung-lions-fa-valuation-2026-2027.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [KBO 여름 폭염 물리학](projects/kbo-summer-heat-physics-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
+| 자료 수집·모델링·검증 | Python, Pandas, PyTorch, CatBoost, LightGBM, 인과 매칭·DiD, 헝가리안 최적 배정, 포아송 몬테카를로·부트스트랩, 2D 공간 슈팅·SOS 검증, 확률 보정 | [토트넘 데 제르비 2.0 분석](projects/epl-tottenham-de-zerbi-2026.ko.md), [맨유 25/26–26/27 체제 변화 분석](projects/epl-manutd-carrick-pochettino-2026.ko.md), [MLB 화이트삭스 스카우팅](projects/mlb-white-sox-scouting.ko.md), [두산 곽빈 3D 볼배합 시퀀싱](projects/doosan-kwak-bin-pitch-sequencing-2026.ko.md), [고우석 MLB 3D 해부](projects/kbo-mlb-go-woosuk-forensics-2023-2026.ko.md), [2027 KBO 미계약 FA 최적 매칭](projects/kbo-2027-fa-optimal-fit-matching.ko.md), [KBO 2군 재정비 인과검증](projects/kbo-demotion-causal-inference-2023-2026.ko.md), [KBO 카운트 게임이론](projects/kbo-count-game-theory-2023-2026.ko.md), [삼성 FA 가치평가](projects/samsung-lions-fa-valuation-2026-2027.ko.md), [KBO 승리 방정식](projects/kbo-winning-formula-2023-2026.ko.md), [KBO 여름 폭염 물리학](projects/kbo-summer-heat-physics-2023-2026.ko.md), [SSG 검증](projects/kbo-foreign-player-recruitment.ko.md), [예측 운영](projects/statiz-kbo-prediction.ko.md) |
 | 협업·문서화 | GitHub, 분석 보고서, 세션 자료, 운영·인수인계 문서 | [SDA](projects/sda-leadership.ko.md), [SSG 최종 인수인계](https://github.com/jameshui0228/kbo-foreign-player-recruitment/blob/main/docs/final_project_handoff_2026_06_25.md) |
 
 Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 확인하기 쉬운 역량을 중심으로 구성했습니다.
@@ -66,4 +67,4 @@ Excel과 SQL도 학습·활용해왔지만, 위 표는 현재 공개 자료로 �
 
 세부 기준: [근거와 공개 범위](docs/evidence-and-scope.ko.md)
 
-최근 소개 정리: **2026-12-11**. 각 프로젝트의 데이터·성과 기준일은 개별 문서를 따릅니다.
+최근 소개 정리: **2026-12-12**. 각 프로젝트의 데이터·성과 기준일은 개별 문서를 따릅니다.
