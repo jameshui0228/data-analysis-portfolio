@@ -1,6 +1,6 @@
 # 강등 확률 33.7%, 부상 겹치면 61.4% — 맨유는 어쩌다 진짜 강등 후보가 됐나
 
-[English Case Study](epl-manutd-carrick-pochettino-2026.md) · [포트폴리오로 돌아가기](../README.ko.md) · [공개 저장소](https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026)
+[English Case Study](epl-manutd-carrick-pochettino-2026.md) · [긴급 후속 2편 보기 (12/14 포체티노 경질 판정)](epl-manutd-pochettino-verdict-2026.ko.md) · [포트폴리오로 돌아가기](../README.ko.md) · [공개 저장소](https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026)
 
 ## 프로젝트 개요
 

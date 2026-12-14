@@ -1,6 +1,6 @@
 # 33.7% Relegation Risk (61.4% With Injuries): How Manchester United Became Real Relegation Candidates
 
-[한국어 사례](epl-manutd-carrick-pochettino-2026.ko.md) · [Back to Portfolio](../README.md) · [Public Repository](https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026)
+[한국어 사례](epl-manutd-carrick-pochettino-2026.ko.md) · [Series Part 2 (Dec 14 Sack Verdict)](epl-manutd-pochettino-verdict-2026.md) · [Back to Portfolio](../README.md) · [Public Repository](https://github.com/jameshui0228/epl-manutd-carrick-pochettino-2026)
 
 ## Project Overview
 
